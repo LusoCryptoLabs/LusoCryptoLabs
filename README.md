@@ -10,15 +10,15 @@ The list below updates itself each day from GitHub's public data.
 
 ### Writing
 
+- [Before mainnet: 20 questions and 24 CKB script bug classes | 上主网之前](https://talk.nervos.org/t/before-mainnet-20-questions-and-24-ckb-script-bug-classes/11397) (2026-11-30)
 - [CKB Pulse today: a new look, lessons from real fixes, and CKB inside your tools](https://talk.nervos.org/t/ckb-pulse-today-a-new-look-lessons-from-real-fixes-and-ckb-inside-your-tools/11268) (2026-11-19)
 - [RFC draft: Lock Proof, proving control of a CKB lock](https://talk.nervos.org/t/rfc-draft-lock-proof-proving-control-of-a-ckb-lock/11260) (2026-11-19)
 - [Community Fund DAO voting in numbers](https://talk.nervos.org/t/community-fund-dao-voting-in-numbers/11246) (2026-11-17)
 - [A second post-quantum lock for CKB? ML-DSA beside SPHINCS+, checked and measured](https://talk.nervos.org/t/a-second-post-quantum-lock-for-ckb-ml-dsa-beside-sphincs-checked-and-measured/11217) (2026-11-15)
-- [Private payments in Cellula Wallet, on testnet](https://talk.nervos.org/t/private-payments-in-cellula-wallet-on-testnet/11207) (2026-11-12)
 
 All of it, with our research and packages: [lusocryptolabs.com/record.html](https://lusocryptolabs.com/record.html).
 
-So far: 19 pull requests merged in 6 repositories, 5 open, and 20 reports.
+So far: 19 pull requests merged in 6 repositories, 6 open, and 20 reports.
 
 ### Fiber ([nervosnetwork/fiber](https://github.com/nervosnetwork/fiber))
 
@@ -85,6 +85,7 @@ Merged:
 
 Open:
 
+- [rfcs#459](https://github.com/nervosnetwork/rfcs/pull/459) docs(rfc): add lock proof proposal (open)
 - [triptych#117](https://github.com/tari-project/triptych/pull/117) fix: increase weight entropy for parallel proofs (open)
 - [ckb-explorer-frontend#2143](https://github.com/nervosnetwork/ckb-explorer-frontend/pull/2143) fix: point the cells scripts at their upgraded deployments (open)
 - [docs.nervos.org#966](https://github.com/nervosnetwork/docs.nervos.org/pull/966) docs: add known pitfalls to the script testing guide (open)
