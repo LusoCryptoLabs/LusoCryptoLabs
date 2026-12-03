@@ -18,7 +18,7 @@ The list below updates itself each day from GitHub's public data.
 
 All of it, with our research and packages: [lusocryptolabs.com/record.html](https://lusocryptolabs.com/record.html).
 
-So far: 19 pull requests merged in 6 repositories, 6 open, and 20 reports.
+So far: 20 pull requests merged in 7 repositories, 5 open, and 20 reports.
 
 ### Fiber ([nervosnetwork/fiber](https://github.com/nervosnetwork/fiber))
 
@@ -79,6 +79,7 @@ Merged:
 
 Merged:
 
+- [docs.nervos.org#966](https://github.com/nervosnetwork/docs.nervos.org/pull/966) docs: add known pitfalls to the script testing guide (merged 2026-12-02)
 - [twine#2](https://github.com/chukwuma619/twine/pull/2) feat(fiber): pay invoices with a trampoline route hint (merged 2026-11-13)
 - [ckbdapps#7](https://github.com/CKBFansDAO/ckbdapps/pull/7) content: Cellula.id links, contracts and Dev Tools (merged 2026-10-29)
 - [CrowdCell#10](https://github.com/alesfer001/CrowdCell/pull/10) feat: show .cell names for creators and backers (merged 2026-10-13)
@@ -88,7 +89,6 @@ Open:
 - [rfcs#459](https://github.com/nervosnetwork/rfcs/pull/459) docs(rfc): add lock proof proposal (open)
 - [triptych#117](https://github.com/tari-project/triptych/pull/117) fix: increase weight entropy for parallel proofs (open)
 - [ckb-explorer-frontend#2143](https://github.com/nervosnetwork/ckb-explorer-frontend/pull/2143) fix: point the cells scripts at their upgraded deployments (open)
-- [docs.nervos.org#966](https://github.com/nervosnetwork/docs.nervos.org/pull/966) docs: add known pitfalls to the script testing guide (open)
 
 <details><summary>12 reports (6 open)</summary>
 
