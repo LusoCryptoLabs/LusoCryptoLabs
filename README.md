@@ -10,15 +10,15 @@ The list below updates itself each day from GitHub's public data.
 
 ### Writing
 
+- [Cais 7: a browser shooter built on CKB, in open beta until December 31](https://talk.nervos.org/t/cais-7-a-browser-shooter-built-on-ckb-in-open-beta-until-december-31/11595) (2026-12-27)
 - [Sorus: an open protocol for badges and tickets on CKB, with no CKB locked to hold them](https://talk.nervos.org/t/sorus-an-open-protocol-for-badges-and-tickets-on-ckb-with-no-ckb-locked-to-hold-them/11587) (2026-12-25)
 - [Before mainnet: 20 questions and 24 CKB script bug classes | 上主网之前](https://talk.nervos.org/t/before-mainnet-20-questions-and-24-ckb-script-bug-classes/11397) (2026-11-30)
 - [CKB Pulse today: a new look, lessons from real fixes, and CKB inside your tools](https://talk.nervos.org/t/ckb-pulse-today-a-new-look-lessons-from-real-fixes-and-ckb-inside-your-tools/11268) (2026-11-19)
 - [RFC draft: Lock Proof, proving control of a CKB lock](https://talk.nervos.org/t/rfc-draft-lock-proof-proving-control-of-a-ckb-lock/11260) (2026-11-19)
-- [Community Fund DAO voting in numbers](https://talk.nervos.org/t/community-fund-dao-voting-in-numbers/11246) (2026-11-17)
 
 All of it, with our research and packages: [lusocryptolabs.com/record.html](https://lusocryptolabs.com/record.html).
 
-So far: 21 pull requests merged in 8 repositories, 4 open, and 21 reports.
+So far: 21 pull requests merged in 8 repositories, 5 open, and 21 reports.
 
 ### Fiber ([nervosnetwork/fiber](https://github.com/nervosnetwork/fiber))
 
@@ -87,6 +87,7 @@ Merged:
 
 Open:
 
+- [Vowd#1](https://github.com/ArhamKhan117/Vowd/pull/1) feat(badges): add sorus badges on testnet (open)
 - [rfcs#459](https://github.com/nervosnetwork/rfcs/pull/459) docs(rfc): add lock proof proposal (open)
 - [triptych#117](https://github.com/tari-project/triptych/pull/117) fix: increase weight entropy for parallel proofs (open)
 
