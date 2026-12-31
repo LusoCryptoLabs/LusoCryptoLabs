@@ -10,11 +10,11 @@ The list below updates itself each day from GitHub's public data.
 
 ### Writing
 
+- [What is a token for, if not for selling?](https://talk.nervos.org/t/what-is-a-token-for-if-not-for-selling/11613) (2026-12-31)
 - [What you can build with Sorus, in a few lines](https://talk.nervos.org/t/what-you-can-build-with-sorus-in-a-few-lines/11602) (2026-12-29)
 - [Cais 7: a browser shooter built on CKB, in open beta until December 31](https://talk.nervos.org/t/cais-7-a-browser-shooter-built-on-ckb-in-open-beta-until-december-31/11595) (2026-12-27)
 - [Sorus: an open protocol for badges and tickets on CKB, with no CKB locked to hold them](https://talk.nervos.org/t/sorus-an-open-protocol-for-badges-and-tickets-on-ckb-with-no-ckb-locked-to-hold-them/11587) (2026-12-25)
 - [Before mainnet: 20 questions and 24 CKB script bug classes | 上主网之前](https://talk.nervos.org/t/before-mainnet-20-questions-and-24-ckb-script-bug-classes/11397) (2026-11-30)
-- [CKB Pulse today: a new look, lessons from real fixes, and CKB inside your tools](https://talk.nervos.org/t/ckb-pulse-today-a-new-look-lessons-from-real-fixes-and-ckb-inside-your-tools/11268) (2026-11-19)
 
 All of it, with our research and packages: [lusocryptolabs.com/record.html](https://lusocryptolabs.com/record.html).
 
